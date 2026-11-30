@@ -4,159 +4,294 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AstroWind — Free template for creating websites with Astro + Tailwind CSS</title>
+
+    <title>AstroWind — Astro + Tailwind CSS</title>
 
     <link rel="icon" href="./assets/images/apple-touch-icon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="./css/output.css">
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="./css/output.css">
 </head>
 
-<body class="bg-[#030620]">
-    <nav id="navbar"
-        class="w-full h-[60px] bg-transparent flex justify-between items-center text-white p-[0_50px] fixed top-0 left-0 z-50 transition-all duration-300">
+<body class="bg-[#030620] text-white">
 
-        <div class="left-nav text-[20px] font-bold">
-            🚀 AstroWind
-        </div>
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 z-50 w-full bg-transparent transition-all duration-300">
 
+        <div class="container mx-auto flex h-[60px] items-center justify-between px-4 sm:px-6 lg:px-8">
 
-        <div class="center-nav text-white flex gap-[30px]">
-            <a href="#" class="">Home<i class="fa-solid fa-angle-down"></i></a>
-            <a href="#" class="">Pages<i class="fa-solid fa-angle-down"></i></a>
-            <a href="#" class="">Landing<i class="fa-solid fa-angle-down"></i></a>
-            <a href="#" class="">Blog<i class="fa-solid fa-angle-down"></i></a>
-            <a href="#" class="">Widgets</a>
-        </div>
+            <!-- Logo -->
+            <div class="text-xl font-bold">
+                🚀 AstroWind
+            </div>
 
+            <!-- Mobile Menu Button -->
+            <input type="checkbox" id="menu" class="peer hidden">
 
-        <div class="right-nav text-white flex items-center gap-[20px]">
-            <a href="#" class="p-[6px] hover:bg-gray-600 rounded-md">
-                <svg class="md:h-5 h-6 md:inline-block md:w-5 w-6" data-icon="tabler:sun" height="1em"
-                    viewBox="0 0 24 24" width="1em" data-astro-cid-4vhgjfnb="true">
-                    <symbol id="ai:tabler:sun">
-                        <path
-                            d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0m-5 0h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7l-.7.7m0 11.4l.7.7m-12.1-.7l-.7.7"
-                            fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
-                            stroke-width="2"></path>
-                    </symbol>
-                    <use href="#ai:tabler:sun"></use>
-                </svg>
-            </a>
+            <label for="menu" class="cursor-pointer text-2xl lg:hidden">
+                <i class="fa-solid fa-bars"></i>
+            </label>
 
-            <a href="#" class="p-[6px] hover:bg-gray-600 rounded-md">
-                <svg class="h-5 w-5" data-icon="tabler:rss" viewBox="0 0 24 24" width="1em"
-                    data-astro-cid-nswrv7r3="true">
-                    <symbol id="ai:tabler:rss">
-                        <path d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0-2 0M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none"
-                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                        </path>
-                    </symbol>
-                    <use href="#ai:tabler:rss"></use>
-                </svg>
-            </a>
-            <a href="#"
-                class="border border-gray-600 p-[5px_20px] hover:bg-gray-600 rounded-4xl transition-all duration-700">Download</a>
+            <!-- Navigation Links -->
+            <div class="absolute top-[60px] left-0 hidden w-full flex-col gap-5 bg-[#030620]/95 p-6 backdrop-blur-xl peer-checked:flex lg:static lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-7 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+
+                <a href="#" class="hover:text-blue-400">
+                    Home <i class="fa-solid fa-angle-down text-xs"></i>
+                </a>
+
+                <a href="#" class="hover:text-blue-400">
+                    Pages <i class="fa-solid fa-angle-down text-xs"></i>
+                </a>
+
+                <a href="#" class="hover:text-blue-400">
+                    Landing <i class="fa-solid fa-angle-down text-xs"></i>
+                </a>
+
+                <a href="#" class="hover:text-blue-400">
+                    Blog <i class="fa-solid fa-angle-down text-xs"></i>
+                </a>
+
+                <a href="#" class="hover:text-blue-400">
+                    Widgets
+                </a>
+
+                <!-- Right Navigation -->
+                <div class="flex items-center gap-4 lg:ml-4">
+
+                    <a href="#" class="rounded-md p-2 hover:bg-gray-600">
+                        <i class="fa-solid fa-sun"></i>
+                    </a>
+
+                    <a href="#" class="rounded-md p-2 hover:bg-gray-600">
+                        <i class="fa-solid fa-rss"></i>
+                    </a>
+
+                    <a href="#" class="rounded-full border border-gray-600 px-5 py-2 transition hover:bg-gray-600">
+                        Download
+                    </a>
+
+                </div>
+            </div>
+
         </div>
     </nav>
+
     <main>
 
-        <section class="w-full min-h-screen">
-            <div class="container mx-auto flex flex-col items-center justify-center text-white min-h-screen gap-6">
+        <!-- Hero Section -->
+        <section class="flex min-h-screen w-full items-center">
 
-                <h1 class="text-[50px] text-center font-bold px-[100px]">
+            <div class="container mx-auto flex flex-col items-center justify-center gap-6 px-4 pt-20 sm:px-6 lg:px-8">
+
+                <h1 class="max-w-5xl text-center text-3xl font-bold leading-tight sm:text-4xl md:text-5xl lg:text-6xl">
+
                     Free template for creating websites with
-                    <br>
-                    Astro v7 + Tailwind CSS
+
+                    <br class="hidden sm:block">
+
+                    <span class="text-blue-400">
+                        Astro v7 + Tailwind CSS
+                    </span>
+
                 </h1>
 
-                <p class="text-center text-[20px] px-[250px] text-[#BAC4D3]">
-                    AstroWind is a free, customizable and production-ready template for Astro v7 + Tailwind CSS v4.
-                    Suitable for Startups, Small Business, SaaS websites, Professional Portfolios, Marketing websites,
-                    Landing Pages & Blogs.
+                <p class="max-w-4xl text-center text-base leading-7 text-[#BAC4D3] sm:text-lg md:text-xl">
+
+                    AstroWind is a free, customizable and production-ready template
+                    for Astro v7 + Tailwind CSS v4. Suitable for Startups, Small
+                    Business, SaaS websites, Professional Portfolios, Marketing
+                    websites, Landing Pages & Blogs.
+
                 </p>
 
-                <div class="hero-btn-group flex justify-center gap-8 w-full mt-6">
-                    <a href="#" class="p-[15px_30px] bg-blue-600 rounded-4xl">Get template<i
-                            class="bi bi-download ml-[5px]"></i></a>
+                <!-- Hero Buttons -->
+                <div class="mt-4 flex w-full flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
 
-                    <a href="#"
-                        class="border border-gray-600 p-[15px_35px] hover:bg-gray-600 rounded-4xl transition-all duration-700">Learn
-                        more</a>
+                    <a href="#" class="rounded-full bg-blue-600 px-8 py-4 transition hover:bg-blue-700">
+
+                        Get template
+                        <i class="bi bi-download ml-2"></i>
+
+                    </a>
+
+                    <a href="#" class="rounded-full border border-gray-600 px-8 py-4 transition hover:bg-gray-600">
+
+                        Learn more
+
+                    </a>
+
                 </div>
 
             </div>
+
         </section>
 
+        <!-- Hero Image -->
+        <section class="flex min-h-[50vh] w-full items-center justify-center px-4 sm:min-h-[70vh] lg:min-h-screen">
 
-        <section
-            class="w-full h-[100vh] bg-[url('../assets/images/hero-image')] bg-no-repeat bg-center bg-[length:80%_80%]">
+            <img src="./assets/images/hero-image" alt="AstroWind Hero Image"
+                class="h-auto w-full max-w-6xl object-contain">
+
         </section>
 
-        <section class=" w-full h-[60px] bg-[#1D293D] flex justify-center items-center">
-            <p class="text-[#E5ECF6] text-[18px]">
-                <svg class="font-bold inline-block align-text-bottom h-5 w-5" data-icon="tabler:info-square"
-                    height="1em" viewBox="0 0 24 24" width="1em">
-                    <symbol id="ai:tabler:info-square">
-                        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
-                            stroke-width="2">
-                            <path d="M12 9h.01M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
-                            </path>
-                            <path d="M11 12h1v4h1"></path>
-                        </g>
-                    </symbol>
-                    <use href="#ai:tabler:info-square"></use>
-                </svg>Philosophy:Simplicity, Best Practices and High Performance
+        <!-- Philosophy Section -->
+        <section class="flex min-h-[60px] w-full items-center justify-center bg-[#1D293D] px-4 py-4">
+
+            <p class="text-center text-sm text-[#E5ECF6] sm:text-base md:text-lg">
+
+                <i class="fa-solid fa-circle-info mr-2"></i>
+
+                Philosophy: Simplicity, Best Practices and High Performance
+
             </p>
+
         </section>
-        <section class="w-full min-h-screen">
-            <div class="container mx-auto  mt-[60px] text-white min-h-screen">
 
-                <h4 class="text-center text-2xl">Features</h4>
+        <!-- Features Section -->
+        <section class="w-full py-16 sm:py-20">
 
-                <h3 class="text-[36px] text-center font-bold px-[100px]">
+            <!-- Features Heading -->
+            <div class="container mx-auto mb-12 px-4 sm:px-6 lg:px-8">
+
+                <h4 class="mb-3 text-center text-xl text-blue-400 sm:text-2xl">
+                    Features
+                </h4>
+
+                <h2 class="mb-5 text-center text-3xl font-bold sm:text-4xl md:text-5xl">
+
                     What you get with AstroWind
-                </h3>
 
-                <p class="text-center text-[20px] px-[250px] text-[#BAC4D3]">
-                    One of the most professional and comprehensive templates currently on the market. Most starred &
-                    forked Astro theme in 2022, 2023, 2024 and 2025.
+                </h2>
+
+                <p class="mx-auto max-w-4xl text-center text-base leading-7 text-[#BAC4D3] sm:text-lg md:text-xl">
+
+                    One of the most professional and comprehensive templates
+                    currently on the market. Most starred & forked Astro theme
+                    in 2022, 2023, 2024 and 2025.
+
                 </p>
+
             </div>
-            <div class="grid grid-cols-2 text-white m-3">
 
-                <div class="flex mx-auto ">
-                    <div class="h-10 w-10 bg-blue-600 rounded-full flex justify-center items-center">
-                        <i class="fa-brands fa-tailwind-css"></i>
+            <!-- Features Grid -->
+            <div class="container mx-auto grid grid-cols-1 gap-8 px-4 sm:px-6 md:grid-cols-2 lg:gap-12 lg:px-8">
+
+                <!-- Feature 1 -->
+                <div class="flex items-start gap-4">
+
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
+
+                        <i class="fa-brands fa-tailwind-css text-xl"></i>
+
                     </div>
 
+                    <div>
+                        <h3 class="mb-3 text-lg font-bold sm:text-xl">
 
-                    <div class="ml-5">
-                        <h3 class="text-2xl font-medium my-3">Astro + Tailwind CSS Integration</h3>
-                        <p>A seamless integration between two great frameworks that offer high productivity,
-                            performance and versatility. Now powered by Tailwind CSS v4.</p>
+                            Astro + Tailwind CSS Integration
+
+                        </h3>
+
+                        <p class="leading-7 text-[#BAC4D3]">
+
+                            A seamless integration between two great frameworks
+                            that offer high productivity, performance and
+                            versatility. Now powered by Tailwind CSS v4.
+
+                        </p>
                     </div>
+
                 </div>
-                <div class="flex">
-                    <div class=" flex justify-center items-center shrink-0">
-                        <i
-                            class="bg-blue-600 rounded-full fa-brands fa-tailwind-css text-white text-xl p-[20px_20px]"></i>
+
+                <!-- Feature 2 -->
+                <div class="flex items-start gap-4">
+
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
+
+                        <i class="fa-solid fa-bolt text-xl"></i>
+
                     </div>
 
+                    <div>
+                        <h3 class="mb-3 text-lg font-bold sm:text-xl">
 
-                    <div class="ml-5">
-                        <h3 class="text-2xl font-medium my-3">Astro + Tailwind CSS Integration</h3>
-                        <p>A seamless integration between two great frameworks that offer high productivity,
-                            performance and versatility. Now powered by Tailwind CSS v4.</p>
+                            High Performance
+
+                        </h3>
+
+                        <p class="leading-7 text-[#BAC4D3]">
+
+                            Built with modern technologies to deliver fast
+                            loading times and a smooth browsing experience.
+
+                        </p>
                     </div>
+
                 </div>
+
+                <!-- Feature 3 -->
+                <div class="flex items-start gap-4">
+
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
+
+                        <i class="fa-solid fa-mobile-screen text-xl"></i>
+
+                    </div>
+
+                    <div>
+                        <h3 class="mb-3 text-lg font-bold sm:text-xl">
+
+                            Fully Responsive
+
+                        </h3>
+
+                        <p class="leading-7 text-[#BAC4D3]">
+
+                            Responsive layouts that look great on mobile,
+                            tablet, laptop and desktop screens.
+
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="flex items-start gap-4">
+
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
+
+                        <i class="fa-solid fa-code text-xl"></i>
+
+                    </div>
+
+                    <div>
+                        <h3 class="mb-3 text-lg font-bold sm:text-xl">
+
+                            Clean & Modern Code
+
+                        </h3>
+
+                        <p class="leading-7 text-[#BAC4D3]">
+
+                            Organized and maintainable code following modern
+                            frontend development practices.
+
+                        </p>
+                    </div>
+
+                </div>
+
             </div>
+
         </section>
 
     </main>
 
     <script src="./js/script.js"></script>
+
 </body>
 
 </html>
