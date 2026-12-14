@@ -11,7 +11,8 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"> -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <link rel="stylesheet" href="./css/output.css">
 </head>
@@ -181,7 +182,7 @@
             <div class="mx-4 sm:mx-8 md:mx-16 lg:mx-24 xl:mx-33">
                 <div class="container mx-auto grid grid-cols-1 gap-8 px-4 sm:px-6 md:grid-cols-2 lg:gap-12 lg:px-8">
                     <!-- Feature 1 -->
-                    <div class="flex items-start gap-4">
+                    <div class="flex items-start gap-4" data-aos="fade-right">
 
                         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
 
@@ -217,7 +218,7 @@
                     </div>
 
                     <!-- Feature 2 -->
-                    <div class="flex items-start gap-4">
+                    <div class="flex items-start gap-4" data-aos="fade-left">
 
                         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
 
@@ -252,7 +253,7 @@
                     </div>
 
                     <!-- Feature 3 -->
-                    <div class="flex items-start gap-4">
+                    <div class="flex items-start gap-4" data-aos="fade-right">
 
                         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
                             <svg class="text-white text-2xl" data-icon="tabler:list-check" height="1em"
@@ -286,7 +287,7 @@
                     </div>
 
                     <!-- Feature 4 -->
-                    <div class="flex items-start gap-4">
+                    <div class="flex items-start gap-4" data-aos="fade-left">
 
                         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
 
@@ -323,7 +324,7 @@
 
                     </div>
                     <!-- Feature 5 -->
-                    <div class="flex items-start gap-4">
+                    <div class="flex items-start gap-4" data-aos="fade-right">
 
                         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
 
@@ -356,7 +357,7 @@
 
                     </div>
                     <!-- Feature 6 -->
-                    <div class="flex items-start gap-4">
+                    <div class="flex items-start gap-4" data-aos="fade-left">
 
                         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600">
 
@@ -412,13 +413,13 @@
                 <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-2 lg:gap-20">
 
                     <!-- Left Image -->
-                    <div class="left w-full md:order-1">
+                    <div class="left w-full md:order-1" data-aos="fade-right">
                         <img class="mx-auto w-full max-w-md rounded-md object-cover md:max-w-none"
                             src="./assets/images/sideimg-1.jpg" alt="AstroWind template preview" />
                     </div>
 
                     <!-- Right Content -->
-                    <div class="right md:order-2">
+                    <div class="right md:order-2" data-aos="fade-left">
 
                         <h2 class="mb-3 text-2xl font-bold sm:text-3xl">
                             Building on modern foundations
@@ -512,7 +513,7 @@
                 <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-2 lg:gap-20 mt-12">
 
                     <!-- left Content -->
-                    <div class="left pt-8 md:pt-4">
+                    <div class="left pt-8 md:pt-4" data-aos="fade-right">
 
                         <p class="mb-6 text-base leading-7 text-blue-200 sm:text-lg">
                             Ensure your online presence truly represents you.
@@ -620,7 +621,7 @@
                     </div>
 
                     <!-- right Image -->
-                    <div class="right w-full">
+                    <div class="right w-full" data-aos="fade-left">
                         <img class="mx-auto w-full h-full max-w-md rounded-md object-cover md:max-w-none"
                             src="./assets/images/sideimg-2.jpg" alt="AstroWind template preview" />
                     </div>
@@ -642,8 +643,9 @@
                     Provides frequently used components for building websites using Tailwind CSS v4</p>
             </div>
 
-            <div class="grid grid-cols-1 min-[768px]:grid-cols-2 min-[992px]:grid-cols-3 items-stretch gap-8 mt-8 ms-8 me-8">
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+            <div
+                class="grid grid-cols-1 min-[768px]:grid-cols-2 min-[992px]:grid-cols-3 items-stretch gap-8 my-8 ms-8 me-8">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:template" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:template">
@@ -654,9 +656,10 @@
                         <use href="#ai:flat-color-icons:template"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Headers</h4>
-                    <p class="text-[#BAC4D3] font-semibold">Ever tried driving without GPS? Boom! That's why websites need headers for direction.</p>
+                    <p class="text-[#BAC4D3] font-semibold">Ever tried driving without GPS? Boom! That's why websites
+                        need headers for direction.</p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:gallery" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:gallery">
@@ -672,10 +675,11 @@
                         <use href="#ai:flat-color-icons:gallery"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Heros</h4>
-                    <p class="text-[#BAC4D3] font-semibold">Picture a superhero landing – epic, right? That's the job of a Hero section, making grand
+                    <p class="text-[#BAC4D3] font-semibold">Picture a superhero landing – epic, right? That's the job of
+                        a Hero section, making grand
                         entrances</p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:approval" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:approval">
@@ -687,10 +691,11 @@
                         <use href="#ai:flat-color-icons:approval"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Features</h4>
-                    <p class="text-[#BAC4D3] font-semibold">Where websites strut their stuff and show off superpowers. No holding back on the bragging rights
+                    <p class="text-[#BAC4D3] font-semibold">Where websites strut their stuff and show off superpowers.
+                        No holding back on the bragging rights
                         here!</p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:document" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:document">
@@ -701,10 +706,11 @@
                         <use href="#ai:flat-color-icons:document"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Content</h4>
-                    <p class="text-[#BAC4D3] font-semibold">Dive into the meat and potatoes of a site; without it, you'd just be window shopping. Content is
+                    <p class="text-[#BAC4D3] font-semibold">Dive into the meat and potatoes of a site; without it, you'd
+                        just be window shopping. Content is
                         king.</p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:advertising" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:advertising">
@@ -723,10 +729,11 @@
                         <use href="#ai:flat-color-icons:advertising"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Call-to-Action</h4>
-                    <p class="text-[#BAC4D3] font-semibold">That enthusiastic friend who's always urging, "Do it! Do it!"? Yeah, that's this button nudging
+                    <p class="text-[#BAC4D3] font-semibold">That enthusiastic friend who's always urging, "Do it! Do
+                        it!"? Yeah, that's this button nudging
                         you towards adventure.</p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:currency-exchange" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:currency-exchange">
@@ -742,9 +749,10 @@
                         <use href="#ai:flat-color-icons:currency-exchange"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Pricing</h4>
-                    <p class="text-[#BAC4D3] font-semibold">Behold the dessert menu of the website world. Tempting choices await, can you resist?</p>
+                    <p class="text-[#BAC4D3] font-semibold">Behold the dessert menu of the website world. Tempting
+                        choices await, can you resist?</p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:voice-presentation"
                         height="1em" viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:voice-presentation">
@@ -756,10 +764,11 @@
                         <use href="#ai:flat-color-icons:voice-presentation"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Testimonial</h4>
-                    <p class="text-[#BAC4D3] font-semibold">Step into the gossip corner! Here, other visitors spill the beans and share the juicy details.
+                    <p class="text-[#BAC4D3] font-semibold">Step into the gossip corner! Here, other visitors spill the
+                        beans and share the juicy details.
                     </p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:business-contact" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:business-contact">
@@ -774,10 +783,11 @@
                         <use href="#ai:flat-color-icons:business-contact"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Contact</h4>
-                    <p class="text-[#BAC4D3] font-semibold">Like a digital mailbox, but faster! Drop a line, ask a question, or send a virtual high-five.
+                    <p class="text-[#BAC4D3] font-semibold">Like a digital mailbox, but faster! Drop a line, ask a
+                        question, or send a virtual high-five.
                         Ding! Message in.</p>
                 </div>
-                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full">
+                <div class="border-1 border-gray-700 bg-[#0F172B] px-5 pt-5 pb-9 rounded-md h-full" data-aos="fade-up">
                     <svg class="text-primary h-12 mb-6 w-12" data-icon="flat-color-icons:database" height="1em"
                         viewBox="0 0 48 48" width="1em">
                         <symbol id="ai:flat-color-icons:database">
@@ -788,7 +798,8 @@
                         <use href="#ai:flat-color-icons:database"></use>
                     </svg>
                     <h4 class="font-bold text-xl mb-2">Footers</h4>
-                    <p class="text-[#BAC4D3] font-semibold">The footer's like the credits of a movie but sprinkled with easter eggs. Time to hunt!</p>
+                    <p class="text-[#BAC4D3] font-semibold">The footer's like the credits of a movie but sprinkled with
+                        easter eggs. Time to hunt!</p>
                 </div>
             </div>
         </section>
@@ -796,6 +807,14 @@
     </main>
 
     <script src="./js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
 
 </body>
 
