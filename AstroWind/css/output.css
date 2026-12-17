@@ -441,6 +441,9 @@
   .w-\[150px\] {
     width: 150px;
   }
+  .w-\[180px\] {
+    width: 180px;
+  }
   .w-\[800px\] {
     width: 800px;
   }
@@ -595,6 +598,9 @@
   }
   .bg-blue-600 {
     background-color: var(--color-blue-600);
+  }
+  .bg-blue-700 {
+    background-color: var(--color-blue-700);
   }
   .bg-green-600 {
     background-color: var(--color-green-600);
@@ -823,6 +829,9 @@
     display: flex;
   }
   @media (hover: hover) {
+    .hover\:bg-blue-600:hover {
+      background-color: var(--color-blue-600);
+    }
     .hover\:bg-blue-700:hover {
       background-color: var(--color-blue-700);
     }
