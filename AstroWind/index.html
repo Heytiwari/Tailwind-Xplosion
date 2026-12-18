@@ -982,11 +982,13 @@
 
         <section class="pb-18">
             <div class="my-5">
-                <div class="text-center border-1 border-gray-700 mx-60 px-10 py-5 rounded-md flex flex-col justify-center items-center" data-aos="fade-up">
+                <div class="text-center border-1 border-gray-700 mx-60 max-[992px]:mx-30 max-[767px]:mx-15 max-[567px]:mx-7 px-10 py-5 rounded-md flex flex-col justify-center items-center"
+                    data-aos="fade-up">
                     <h2 class="mb-4 text-center text-3xl font-bold">Astro + Tailwind CSS</h2>
                     <p class="text-[#8FA0B8] text-xl">Be very surprised by these huge fake numbers you are seeing on
                         this page. Don't waste more time! :P</p>
-                    <a class="w-[180px] h-[50px] rounded-4xl bg-blue-600 hover:bg-blue-700 mt-10 flex justify-center items-center font-semibold text-[17px]" href="#">Get template <svg xmlns="http://www.w3.org/2000/svg"
+                    <a class="w-[180px] h-[50px] rounded-4xl bg-blue-600 hover:bg-blue-700 mt-10 flex justify-center items-center font-semibold text-[17px]"
+                        href="#">Get template <svg xmlns="http://www.w3.org/2000/svg"
                             class="inline-block h-5 w-5 -mr-1.5 ml-1" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
@@ -997,14 +999,110 @@
             </div>
         </section>
 
-        <section>
-            <hr class="text-gray-700 px-18">
-            <div>
-
-            </div>
-        </section>
-
     </main>
+    <footer class="footer" data-aos="fade-up">
+        <hr class="text-gray-700 px-18">
+        <div
+            class="footer-top grid grid-cols-1 lg:grid-cols-2 px-6 py-10 max-[991px]:place-items-center max-[991px]:gap-10">
+
+            <!-- Logo Section -->
+            <div class="footer-brand" data-aos="fade-up">
+                <h2 class="text-2xl font-bold text-gray-400 mb-2">AstroWind</h2>
+                <p class="text-sm text-gray-500 font-semibold">
+                    <a href="#">Terms</a>
+                    <span>·</span>
+                    <a href="#">Privacy Policy</a>
+                </p>
+            </div>
+
+            <!-- Product -->
+            <div
+                class="main-footer-links grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 max-[991px]:gap-y-10 max-[991px]:gap-x-80 max-[567px]:text-center">
+                <div class="footer-links flex flex-col gap-2" data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-gray-400">Product</h3>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Features</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Security</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline" href="#">Team</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Enterprise</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline" href="#">Customer
+                        stories</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Pricing</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Resources</a>
+                </div>
+
+                <!-- Platform -->
+                <div class="footer-links flex flex-col gap-2" data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-gray-400">Platform</h3>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Developer API</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Partners</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline" href="#">Atom</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Electron</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">AstroWind Desktop</a>
+                </div>
+
+                <!-- Support -->
+                <div class="footer-links flex flex-col gap-2" data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-gray-400">Support</h3>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline" href="#">Docs</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Community Forum</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Professional Services</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Skills</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Status</a>
+                </div>
+
+                <!-- Company -->
+                <div class="footer-links flex flex-col gap-2" data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-gray-400">Company</h3>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">About</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline" href="#">Blog</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Careers</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Press</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline"
+                        href="#">Inclusion</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline" href="#">Social
+                        Impact</a>
+                    <a class="text-sm text-gray-500 font-semibold hover:text-gray-700 hover:underline" href="#">Shop</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom flex justify-between max-[991px]:flex-col max-[991px]:gap-7 max-[991px]:items-center mx-6 py-10">
+
+            <p class="text-gray-500">
+                Made by <a class="font-bold underline" href="#">Rajan Tiwari</a> ·
+                All rights reserved ·
+                Distributed by <a class="font-bold underline" href="#">ThemeWagon</a>.
+            </p>
+
+            <!-- Social Icons -->
+            <div class="social-icons flex flex-wrap gap-4 text-gray-500 text-xl">
+                <a class="p-[7px] hover:bg-[#364153] rounded-md" href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a class="p-[7px] hover:bg-[#364153] rounded-md" href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a class="p-[7px] hover:bg-[#364153] rounded-md" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a class="p-[7px] hover:bg-[#364153] rounded-md" href="#"><i class="fa-solid fa-rss"></i></a>
+                <a class="p-[7px] hover:bg-[#364153] rounded-md" href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+
+        </div>
+    </footer>
 
     <script src="./js/script.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
